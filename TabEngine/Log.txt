@@ -1,0 +1,6 @@
+ECHO is off.
+Starting Operation at 2026-02-23 19:41:44 
+Got Admin!!! 
+64-bit Windows 
+Using C:\Users\ChugChugCharles\Desktop\Advanced Code\SCRIPTS\TabEngine\AutoHotkey_2.0.19\AutoHotkey64.exe 
+Operation Done 
